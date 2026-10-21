@@ -38,5 +38,6 @@ This list reflects technologies I am learning and using in projects; proficiency
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/eray-candan-4812082b5)
+- [Email](mailto:erayc1198@gmail.com)
 
-For now, I am sharing LinkedIn as my public contact channel rather than publishing an email address directly in this profile.
+Please use LinkedIn or email for professional, internship, and collaboration inquiries.

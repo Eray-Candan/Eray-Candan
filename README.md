@@ -1,26 +1,42 @@
-# Hi there, I'm a freshman engineering student building intelligent systems with AI 👋
+# Eray Candan
 
-I am a first-year university student deeply passionate about artificial intelligence and software architecture. My development philosophy revolves around **"Vibe Coding"**—treating AI as a collaborative partner rather than just a tool. Instead of getting bogged down in boilerplate syntax, I focus on system design, logical flow, and precise prompt engineering to orchestrate AI into rapidly building scalable applications.
+**Software Engineering Student | AI Applications & Full-Stack Development**
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+I am a software engineering student building practical projects at the intersection of AI, web development, and intelligent systems. I enjoy turning ideas into working prototypes, learning through implementation, and improving my engineering practices with every project.
 
-### 💻 Engineering Focus & Philosophy
-- **Vibe Coding & AI Orchestration:** Leveraging LLMs to accelerate development cycles, focusing on the "big picture" architecture while guiding AI to write the code.
-- **Intelligent Systems:** Exploring multi-agent ecosystems and autonomous system design.
-- **Algorithmic Logic:** Building automated, data-driven systems (such as algorithmic trading logic) using Python and C++.
+## Current focus
 
-### 🤝 Let's Collaborate & Build
-I am constantly exploring new ways to integrate generative AI into real-world, functional software. I am always open to:
-- **Brainstorming & Strategy:** Discussing innovative personal projects or the future of AI-driven development.
-- **Collaborative Ventures:** Partnering on ideas that require a blend of creative AI logic and structured software architecture.
-- **Translating Ideas to Reality:** If you have an abstract concept and need a strategic perspective on how to bring it to life using modern AI tools, let's talk.
+- **AI applications:** experimenting with AI-assisted workflows and intelligent systems.
+- **Full-stack development:** building web experiences and learning how to connect interfaces, APIs, and application logic.
+- **Software engineering fundamentals:** strengthening programming, architecture, testing, and maintainability through hands-on projects.
 
----
-📫 **Let's Connect:** [www.linkedin.com/in/eray-candan-4812082b5] | ✉️ **Email:** [erayc1198@gmail.com]
+## Selected projects
+
+### SILENA
+A minimal habit and personal-rhythm tracker with weekly task tracking, a focus timer, and daily reflections.
+
+[View repository](https://github.com/Eray-Candan/SILENA)
+
+### SYNAPS-F
+An experimental image-processing project exploring residual encoding, reconstruction, corruption detection, and image-quality metrics. It is a prototype, not a certified space communication system.
+
+[View repository](https://github.com/Eray-Candan/SYNAPS-F)
+
+### Portfolio
+My personal portfolio website.
+
+[View repository](https://github.com/Eray-Candan/portfolio) · [Open portfolio website](https://portfolio-eta-lemon-14.vercel.app)
+
+## Technologies
+
+- **Languages:** Python, C++, JavaScript, TypeScript
+- **Areas:** AI applications, web development, API integration, image processing
+- **Tools:** Git, GitHub, VS Code
+
+This list reflects technologies I am learning and using in projects; proficiency varies by tool and project.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/eray-candan-4812082b5)
+
+For now, I am sharing LinkedIn as my public contact channel rather than publishing an email address directly in this profile.

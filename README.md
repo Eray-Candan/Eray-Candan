@@ -17,6 +17,11 @@ A minimal habit and personal-rhythm tracker with weekly task tracking, a focus t
 
 [View repository](https://github.com/Eray-Candan/SILENA)
 
+### Wrapped Factory
+Turn your personal data into shareable stories, cards, and visual recaps.
+
+[View repository](https://github.com/Eray-Candan/wrapped-factory)
+
 ### SYNAPS-F
 An experimental image-processing project exploring residual encoding, reconstruction, corruption detection, and image-quality metrics. It is a prototype, not a certified space communication system.
 
